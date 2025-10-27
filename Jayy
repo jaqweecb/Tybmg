@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TYBMG - Transforming Your Behavior & Maintaining Growth</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    /* General Styles */
+    body { font-family: 'Roboto', sans-serif; margin:0; padding:0; line-height:1.6; color:#333; }
+    a { text-decoration:none; color:#fff; }
+    header { background:#4CAF50; color:#fff; padding:20px 0; text-align:center; }
+    nav { display:flex; justify-content:center; gap:20px; margin-top:10px; }
+    nav a { color:#fff; font-weight:700; }
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    h1, h2, h3 { color:#333; }
+    button { background:#4CAF50; border:none; color:#fff; padding:10px 20px; font-size:1rem; cursor:pointer; border-radius:5px; }
+    footer { background:#333; color:#fff; text-align:center; padding:20px; }
+
+    /* Hero Section */
+    .hero { background:#e0f2f1; text-align:center; padding:100px 20px; }
+    .hero h1 { font-size:2.5rem; margin-bottom:20px; }
+    .hero p { font-size:1.2rem; margin-bottom:20px; }
+    
+    /* Program Cards */
+    .programs { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .program-card { background:#f2f2f2; padding:20px; border-radius:10px; text-align:center; }
+    
+    /* Contact Form */
+    form { display:flex; flex-direction:column; gap:10px; max-width:500px; margin:auto; }
+    input, textarea { padding:10px; border-radius:5px; border:1px solid #ccc; width:100%; }
+
+    /* Responsive */
+    @media(max-width:600px) { nav { flex-direction:column; gap:10px; } }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>TYBMG</h1>
+    <p>Transforming Your Behavior & Maintaining Growth</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#pledge">Pledge</a>
+        <a href="#get-involved">Get Involved</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Transforming Youth Behavior & Motivating Generations</h1>
+    <p>Empowering youth and young adults to transform behavior, maintain growth, and inspire positive change in their communities.</p>
+    <button onclick="window.location.href='#get-involved'">Join the Program</button>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About TYBMG</h2>
+    <p>Founded by Jaqweec & Precious Biggles, TYBMG empowers youth and young adults to transform negative behaviors into positive action, build character, and maintain growth. Our mission is to create leaders who inspire future generations through education, mentorship, and community engagement.</p>
+</section>
+
+<!-- Programs Section -->
+<section id="programs">
+    <h2>Programs & Curriculum</h2>
+    <div class="programs">
+        <div class="program-card">
+            <h3>Module 1: Self-Awareness & Transformation</h3>
+            <p>Recognize your behaviors, mindsets, and influences that shape your life.</p>
+        </div>
+        <div class="program-card">
+            <h3>Module 2: Emotional Intelligence</h3>
+            <p>Develop emotional control, communication skills, and empathy for positive interactions.</p>
+        </div>
+        <div class="program-card">
+            <h3>Module 3: Accountability & Responsibility</h3>
+            <p>Take ownership of actions and build habits for lifelong growth.</p>
+        </div>
+        <div class="program-card">
+            <h3>Module 4: Leadership & Purpose</h3>
+            <p>Discover your purpose, develop leadership skills, and inspire others.</p>
+        </div>
+        <div class="program-card">
+            <h3>Module 5: Maintaining Growth</h3>
+            <p>Learn tools and strategies to sustain personal and community development.</p>
+        </div>
+        <div class="program-card">
+            <h3>Module 6: Generational Impact & Legacy</h3>
+            <p>Create a positive legacy and motivate future generations.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Pledge Section -->
+<section id="pledge">
+    <h2>TYBMG Pledge</h2>
+    <p><strong>"I am committed to changing my behavior, growing every day, and making positive choices. I take responsibility for my actions, lead with integrity, and inspire others. I will keep learning, keep improving, and motivate the generations that follow. I am TYBMG, and I will honor this journey."</strong></p>
+</section>
+
+<!-- Get Involved Section -->
+<section id="get-involved">
+    <h2>Get Involved</h2>
+    <p>Join our movement! Volunteer, become a mentor, or support our programs through donations.</p>
+    <button onclick="window.location.href='#contact'">Contact Us</button>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact TYBMG</h2>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 TYBMG - Transforming Your Behavior & Maintaining Growth. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
